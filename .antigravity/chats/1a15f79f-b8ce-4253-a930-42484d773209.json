@@ -28,6 +28,42 @@
       "created_at": "2026-12-22T20:59:35.983Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "c212125b-3904-4d4e-936d-89c2a090157c",
+      "role": "user",
+      "content": "بالعربية",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-22T20:59:51.504Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "8b39fb5b-84c3-4277-8811-66f0024a1b1e",
+      "role": "agent",
+      "content": "يبدو أن رسالتك السابقة كانت غير مكتملة — ماذا تود أن نبني أو بماذا يمكنني مساعدتك؟\n\nمجلد المشروع فارغ حالياً، أخبرني فقط عن فكرة الصفحة الرئيسية (Landing Page) أو التطبيق الذي تريد إنشاءه، مع أي تفاصيل عن المنتج أو التصميم أو الأقسام أو التقنيات التي تفضلها.",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "c212125b-3904-4d4e-936d-89c2a090157c",
+      "created_at": "2026-12-22T21:00:01.912Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "23f5f2e5-9b90-4b9b-8e29-6fa1ca5c542e",
+      "role": "user",
+      "content": "اريد ان تعدي لي تطبيق   وهذا التطبيق عبارة  لدي مؤسسة وعندي فيها عمال اريد ان تعدا لي تطبيق لي  اثبات الحضور اليومي للعمال",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-22T21:01:32.594Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }

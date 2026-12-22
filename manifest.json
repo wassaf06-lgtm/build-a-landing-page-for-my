@@ -1,0 +1,11 @@
+{
+  "name": "حاضر — نظام إثبات الحضور اليومي للعمال",
+  "short_name": "حاضر",
+  "description": "نظام عملي لإثبات ومتابعة الحضور والانصراف اليومي للعمال",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#0f766e",
+  "dir": "rtl",
+  "lang": "ar"
+}
