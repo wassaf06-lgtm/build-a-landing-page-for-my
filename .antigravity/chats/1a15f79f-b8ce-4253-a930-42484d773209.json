@@ -76,6 +76,18 @@
       "created_at": "2026-12-22T21:05:24.003Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "6342bc74-9b03-4e1e-b4ba-ad144430f99b",
+      "role": "user",
+      "content": "كيف يمكنني ان اضعه في  play stor",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-22T21:10:39.152Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
